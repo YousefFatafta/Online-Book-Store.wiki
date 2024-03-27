@@ -14,3 +14,6 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 8. The website shall allow the customers to borrow books.
 
 # Quality Attributes
+# Constraints
+# Actors/ Roles
+# Assumptions
