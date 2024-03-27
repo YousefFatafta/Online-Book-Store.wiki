@@ -12,3 +12,5 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 6. The website shall have a hard copy of the book.
 7. The website shall have a soft copy of the book.
 8. The website shall allow the customers to borrow books.
+
+# Quality Attributes
