@@ -14,6 +14,11 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 8. The website shall allow the customers to borrow books.
 
 # Quality Attributes
+
+1. The website shall have a classic theme.
+2. The website shall be highly responsive.
+3. The website shall be easy to interact with
+
 # Constraints
 # Actors/ Roles
 # Assumptions
