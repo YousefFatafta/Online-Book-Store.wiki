@@ -18,7 +18,6 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 1. The website shall have a classic theme.
 2. The website shall be highly responsive.
 3. The website shall be easy to interact with.
-4. The website shall have high quality pictures of books.
 
 # Constraints
 # Actors/ Roles
