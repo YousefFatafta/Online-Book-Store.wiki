@@ -4,11 +4,11 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 
 # Functional Requirements
 
-1. The website shall allow the user to login and signup.
+1. The website shall allow the customer to login and signup.
 2. The website shall have attractive pictures of books.
 3. The website shall have a small description of every book.
 4. The website shall offer some security, for secure payments.
 5. The website shall be able to verify the location of the customer.
 6. The website shall have a hard copy of the book.
 7. The website shall have a soft copy of the book.
-8. The website shall have a feature to allow users to borrow books.
+8. The website shall allow the customers to borrow books.
