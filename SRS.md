@@ -21,4 +21,6 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 
 # Constraints
 # Actors/ Roles
+- Users: accessing the website to borrow books.
+- Administrators: Responsible for managing the website, user accounts, and security.
 # Assumptions
