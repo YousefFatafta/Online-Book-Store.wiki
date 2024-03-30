@@ -22,7 +22,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 # Constraints
 
 1. Development and deployment timelines shall be defined.
-2. The website development shall be Commitment to the limitations of the chosen technology.
+2. The website development shall be committed to the limitations of the chosen technology.
 
 # Actors/ Roles
 
