@@ -20,7 +20,16 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 3. The website shall be easy to interact with.
 
 # Constraints
+
+1.Development and deployment timelines shall be defined.
+2.The website development shall be Commitment to the limitations of the chosen technology.
+
 # Actors/ Roles
+
 - Users: accessing the website to borrow books.
 - Administrators: Responsible for managing the website, user accounts, and security.
+
 # Assumptions
+
+1.Users are familiar with basic website navigation and interaction.
+2.Customers provide accurate information during registration and transactions.
