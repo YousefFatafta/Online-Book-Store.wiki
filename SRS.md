@@ -32,4 +32,4 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 # Assumptions
 
 1. Users are familiar with basic website navigation and interaction.
-2. Customers provide accurate information during registration and transactions.
+2. Customers provide precise information during registration and transactions.
