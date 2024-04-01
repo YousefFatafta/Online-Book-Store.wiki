@@ -26,7 +26,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 
 # Actors/ Roles
 
-- Customer: accessing the website to borrow books.
+- Customer: accessing the website to borrow or buy books.
 - Administrator: Responsible for managing the website, user accounts, and security.
 
 # Assumptions
