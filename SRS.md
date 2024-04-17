@@ -1,7 +1,12 @@
 # Table of contents
 1. [Introduction](#Introduction)
 2. [Actors and roles](#Actors/_Roles)
-
+3. [Use Case](#Use_Case)
+4. [Context diagram](#Context_Diagram)
+5. [Functional Requirements](#Functional_Requirements)
+6. [Quality Attributes](#Quality_Attributes)
+7. [Constraints](#Constraints)
+8. [Assumptions](#Assumptions)
 
 # Introduction
 
@@ -11,7 +16,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 - Customer: accessing the website to borrow or buy books.
 - Administrator: Responsible for managing the website, user accounts, and security.
 
-# Use case
+# Use Case
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/use%20case%20drawio2.png)
 
 # Context Diagram
