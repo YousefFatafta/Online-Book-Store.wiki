@@ -1,6 +1,6 @@
 # Table of contents
 1. [Introduction](#Introduction)
-1. [Use case](#Actors/ Roles)
+1. [Actors and roles](#Actors/ Roles)
 
 
 # Introduction
