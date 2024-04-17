@@ -2,9 +2,14 @@
 
 Welcome to our website, where we made reading much simpler and easier to you, this website would be the best way to achieve our goal, which is to increase the amount of readers in the world. Our website assures a simple and an easy way of interaction between the user and the website, and the main purpose of our website is to show people how interesting reading books could be, from thrillers to mystery, we offer a wide collection of books that you will like.
 
+# Actors/ Roles
+- Customer: accessing the website to borrow or buy books.
+- Administrator: Responsible for managing the website, user accounts, and security.
+
 # Use case
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/use%20case%20drawio2.png)
 
+#Context Diagram
 # Functional Requirements
 
 1. The website shall allow the customer to login and signup.
@@ -26,11 +31,6 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 
 1. Development and deployment timelines shall be defined.
 2. The website development shall be committed to the limitations of the chosen technology.
-
-# Actors/ Roles
-
-- Customer: accessing the website to borrow or buy books.
-- Administrator: Responsible for managing the website, user accounts, and security.
 
 # Assumptions
 
