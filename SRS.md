@@ -9,7 +9,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 # Use case
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/use%20case%20drawio2.png)
 
-#Context Diagram
+# Context Diagram
 # Functional Requirements
 
 1. The website shall allow the customer to login and signup.
