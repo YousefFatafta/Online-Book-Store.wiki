@@ -1,9 +1,9 @@
 # Table of contents
 1. [Introduction](#Introduction)
 2. [Actors and roles](#Actors/-Roles)
-3. [Use Case](#Use_Case)
-4. [Context diagram](#Context_Diagram)
-5. [Functional Requirements](#Functional_Requirements)
+3. [Use Case](#Use-Case)
+4. [Context diagram](#Context-Diagram)
+5. [Functional Requirements](#Functional-Requirements)
 6. [Quality Attributes](#Quality-Attributes)
 7. [Constraints](#Constraints)
 8. [Assumptions](#Assumptions)
