@@ -2,7 +2,7 @@
 1. [Data Design](#Data_Design)
 2. [Component Diagram](#Component_Diagram)
 3. [Class Diagram](#Class_Diagram)
-4. [Sequence Diagram](#sequence_diagram)
+4. [Sequence Diagram](#sequence_Diagram)
 
 # Data Design
 
