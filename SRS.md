@@ -17,7 +17,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 - Administrator: Responsible for managing the website, user accounts, and security.
 
 # Use Case
-![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/use%20case%20drawio21.png)
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/use%20case%20drawio22.png)
 
 # Context Diagram
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Context.drawio.png)
