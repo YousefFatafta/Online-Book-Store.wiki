@@ -16,11 +16,12 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 - Customer: accessing the website to borrow or buy books.
 - Administrator: Responsible for managing the website, user accounts, and security.
 
+# Context Diagram
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Context1.drawio.png)
+
 # Use Case
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/use%20case%20drawio22.drawio.png)
 
-# Context Diagram
-![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Context1.drawio.png)
 
 # Functional Requirements
 
