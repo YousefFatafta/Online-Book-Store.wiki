@@ -19,10 +19,10 @@ The design revolves around three primary entities: Books, Customers, and Orders.
 
 # Architectural Design
 
-# Component Diagram
+## Component Diagram
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ComponentDiagram.png)
-# Class Diagram
+## Class Diagram
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Class%20Diagram.png)
-# Sequence Diagram
+## Sequence Diagram
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ss1.drawio.png)
 
