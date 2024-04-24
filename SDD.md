@@ -12,10 +12,10 @@ The design revolves around three primary entities: Books, Customers, and Orders.
 
 # UI Design
 
-# prototype 
-# Mock-up
-# WireFrame
-# App Map
+## prototype 
+## Mock-up
+## WireFrame
+## App Map
 
 # Architectural Design
 
