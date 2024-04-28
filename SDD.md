@@ -20,6 +20,7 @@
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Light%20Beige%20Sleek%20and%20Simple%20Blogger%20Personal%20Website.png)
 
 ## Prototype
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/prototype.png)
 
 # Architectural Design
 
