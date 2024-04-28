@@ -11,7 +11,8 @@
 # UI Design
 
 ## prototype 
-![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Landing%20Page.png)
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Landing%20Page%20(1).png)
+
 ## Mock-up
 ## WireFrame
 ## App Map
