@@ -3,6 +3,12 @@
 2. [UI Design](#UI-Design)
 3. [Architectural Design](#Architectural-Design)
 
+# Introduction
+
+## Purpose 
+
+## Scope
+
 # Data Design
 
 ## ERD
@@ -29,4 +35,5 @@
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Class%20Diagram.png)
 ## Sequence Diagram
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ss1.drawio.png)
+
 
