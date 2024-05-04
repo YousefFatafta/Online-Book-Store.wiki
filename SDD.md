@@ -43,6 +43,9 @@ The website or apps design and functionality including features like search and
 1. User Management: Manages user login, registration, profile management, and authorization.
 2. Product Management: Manages the book catalog, which includes adding new titles, updating metadata, and categorizing them.
 3. Order Management: oversees the full
+
+3.The Database maintains many sorts of data required for the system's operation, such as user profiles, product information, order details, and transaction records. It is critical for maintaining data integrity, consistency, and reliability.
+
 ## Class Diagram
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Class%20Diagram.png)
 ## Sequence Diagram
