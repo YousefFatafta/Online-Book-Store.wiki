@@ -40,9 +40,9 @@ The website or apps design and functionality including features like search and
 1. The frontend interface is the user-facing component of the system that renders the bookstore's web pages or mobile app screens. It consists of several features, including the homepage, product listings, search capabilities, user authentication, shopping cart, and payment procedure.
 
 2. Back End Services: 
-1. User Management: Manages user login, registration, profile management, and authorization.
-2. Product Management: Manages the book catalog, which includes adding new titles, updating metadata, and categorizing them.
-3. Order Management: oversees the full
+-- User Management: Manages user login, registration, profile management, and authorization.
+-- Product Management: Manages the book catalog, which includes adding new titles, updating metadata, and categorizing them.
+-- Order Management: oversees the full
 
 3. The Database maintains many sorts of data required for the system's operation, such as user profiles, product information, order details, and transaction records. It is critical for maintaining data integrity, consistency, and reliability.
 
