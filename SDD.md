@@ -9,7 +9,7 @@
 
 ## Scope
 
-The platform on which the bookstore works, whether it is a standalone website, or a marketplace like Amazon or eBay.Accepted payment methods, security measures for payment processing, and payment gateway connection.The website or app's design and functionality, including features like search and filtering options, personalized suggestions, user reviews, a simple payment procedure.
+The website or app's design and functionality including features like search and filtering options, personalized suggestions, user reviews, a simple payment procedure.Determine the types of books to provide, such as  authors, and formats.Set up secure payment methods, speed the checkout process, and ensure the website is mobile-friendly.Provide responsive and helpful customer assistance via email, live chat, and phone to address concerns, resolve issues, and improve the purchasing experience.
 
 # Data Design
 
