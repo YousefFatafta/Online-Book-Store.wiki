@@ -51,7 +51,7 @@ The website or apps design and functionality including features like search and
 * Reviews and Ratings: Connects with third-party services to collect and show book reviews and ratings.
 
 ## Class Diagram
-
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/class1.drawio)
 
 * User: A user of the bookstore system. It includes features like userId, username, password, and email. Users can log in, browse books, search for books, add goods to their cart, view their cart, and then check out.
 * Book: This is a book that is offered in the bookstore. It contains attributes such as bookId, title, author, price, quantityAvailable, and genre. Users can obtain book information such as the title, author, price, number available, and genre.
