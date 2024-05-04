@@ -7,9 +7,11 @@
 
 ## Purpose 
 
+Successful online bookshops build reader community through features such as book clubs, discussion forums and author events. These platforms encourage connection and dialogue among book lovers, thereby improving the overall reading experience.A professional online bookstore attempts to provide exceptional customer service so that customers have a pleasant buying experience. This includes elements such as user-friendly websites, safe payment methods and responsive customer service.
+
 ## Scope
 
-The website or app's design and functionality including features like search and filtering options, personalized suggestions, user reviews, a simple payment procedure.Determine the types of books to provide, such as  authors, and formats.Set up secure payment methods, speed the checkout process, and ensure the website is mobile-friendly.Provide responsive and helpful customer assistance via email, live chat, and phone to address concerns, resolve issues, and improve the purchasing experience.
+The website or apps design and functionality including features like search and filtering options, personalized suggestions, user reviews and simple payment procedure.Determine the types of books to provide, such as  authors, and formats.Set up secure payment methods and speed the checkout process.Provide responsive and helpful customer assistance via email, live chat and phone to address concerns, resolve issues and improve the purchasing experience.
 
 # Data Design
 
