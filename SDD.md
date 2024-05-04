@@ -37,6 +37,7 @@ The website or apps design and functionality including features like search and
 ## Component Diagram
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ComponentDiagram.png)
 
+###Overview
 1. The frontend interface is the user-facing component of the system that renders the bookstore's web pages or mobile app screens. It consists of several features, including the homepage, product listings, search capabilities, user authentication, shopping cart, and payment procedure.
 
 2. Back End Services: 
@@ -53,6 +54,8 @@ The website or apps design and functionality including features like search and
 ## Class Diagram
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/classDiagram.png)
 
+###Components
+
 * User: A user of the bookstore system. It includes features like userId, username, password, and email. Users can log in, browse books, search for books, add goods to their cart, view their cart, and then check out.
 * Book: This is a book that is offered in the bookstore. It contains attributes such as bookId, title, author, price, quantityAvailable, and genre. Users can obtain book information such as the title, author, price, number available, and genre.
 * Cart: This represents a user's shopping cart. It includes a map of goods (books) and their quantities. Users can add and remove things from their carts, update item quantities, retrieve cart items, and calculate total amounts.
@@ -60,5 +63,7 @@ The website or apps design and functionality including features like search and
 
 ## Sequence Diagram
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ss1.drawio.png)
+
+###Interactions
 
 
