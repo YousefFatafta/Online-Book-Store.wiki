@@ -38,18 +38,18 @@ The website design and functionality including features like search and filteri
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ComponentDiagram.png)
 
 ### Overview
-1. The frontend interface is the user-facing component of the system that renders the bookstore's web pages or mobile app screens. It consists of several features, including the homepage, product listings, search capabilities, user authentication, shopping cart, and payment procedure.
+1. The frontend interface is the user-facing component of the system that renders the bookstore's web pages or mobile app screens. It consists of several features, including the public website, homepage, book listings, search capabilities, user authentication, shopping cart, and payment webapp.
 
 2. Back End Services: 
 * User Management: Manages user login, registration, profile management, and authorization.
 * Product Management: Manages the book catalog, which includes adding new titles, updating metadata, and categorizing them.
 * Order Management: oversees the full
 
-3. The Database maintains many sorts of data required for the system's operation, such as user profiles, product information, order details, and transaction records. It is critical for maintaining data integrity, consistency, and reliability.
+3. The Database maintains many sorts of data required for the system's operation, such as user information, product information, stock availability, and transaction records. It is critical for maintaining data integrity, consistency, and reliability.
 
 4. Integration APIS: 
-* Social Media Platforms: Integrates with social media platforms to enable user authentication, sharing, and marketing.
-* Reviews and Ratings: Connects with third-party services to collect and show book reviews and ratings.
+* Payment Gateway: Its responsible of the payment and the authentication of the transaction made by the customer.
+* SMS Gateway: Its responsible of sending an SMS message to the user to confirm the order and the payment.
 
 ## Class Diagram
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/classDiagram.png)
