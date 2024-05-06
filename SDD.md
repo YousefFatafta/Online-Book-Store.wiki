@@ -52,7 +52,7 @@ The website or apps design and functionality including features like search and
 * Reviews and Ratings: Connects with third-party services to collect and show book reviews and ratings.
 
 ## Class Diagram
-![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/classDiagram2.png)
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/classDiagram2.drawio.png)
 
 ### Components
 
