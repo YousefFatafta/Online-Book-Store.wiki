@@ -61,6 +61,8 @@ The website design and functionality including features like search and filteri
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/prototype.png)
 
 # Dependencies
+## External libraries
+* Django is a high-level Python web framework that encourages rapid development and clean, pragmatic design. It is easy to use and offer various amount of functionalities that helps us to develop a good website.
 
 ## Services
 * We used PayPal API to offer authentication to the paypment made by the customer for the order, and because it offers a safe way of making transactions
