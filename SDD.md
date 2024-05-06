@@ -11,7 +11,7 @@ Successful online bookshops build reader community through features such as book
 
 ## Scope
 
-The website design and functionality including features like search and filtering options, personalized suggestions, user reviews and simple payment procedure.Determine the types of books to provide, such as  authors, and formats.Set up secure payment methods and speed the checkout process.Provide responsive and helpful customer assistance via email, live chat and phone to address concerns, resolve issues and improve the purchasing experience.
+The website design and functionality including features like search and filtering options, personalized suggestions, user reviews and simple payment procedure. Determine the types of books to provide, such as authors, and formats. Set up secure payment methods and speed the checkout process. Provide a simple and attractive design of the interface.
 
 # Data Design
 
