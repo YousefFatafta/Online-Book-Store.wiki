@@ -7,7 +7,7 @@
 
 ## Purpose 
 
-Successful online bookshops build reader community through features such as book clubs, discussion forums and author events. These platforms encourage connection and dialogue among book lovers, thereby improving the overall reading experience.A professional online bookstore attempts to provide exceptional customer service so that customers have a pleasant buying experience. This includes elements such as safe payment methods and responsive customer service.
+These platforms encourage connection and dialogue among book lovers, thereby improving the overall reading experience. The online bookstore attempts to provide exceptional customer service so that customers have a pleasant buying experience. This includes elements such as safe payment methods and responsive customer service. It describe the functionality of the platform and how it works. 
 
 ## Scope
 
