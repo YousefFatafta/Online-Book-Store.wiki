@@ -13,24 +13,6 @@ These platforms encourage connection and dialogue among book lovers, thereby imp
 
 The website design and functionality including features like search and filtering options, personalized suggestions, user reviews and simple payment procedure. Determine the types of books to provide, such as authors, and formats. Set up secure payment methods and speed the checkout process. Provide a simple and attractive design of the interface.
 
-# Data Design
-
-## ERD
-![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ERD.drawio.png)
-
-# UI Design
-
-## App Map 
-![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Landing%20Page%20(1).png)
-
-## WireFrame
-
-## Mock-up
-![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/WireFrame.png)
-
-## Prototype
-![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/prototype.png)
-
 # Architectural Design
 
 ## Overview
@@ -60,5 +42,25 @@ The website design and functionality including features like search and filteri
 ## Interactions
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ss1.drawio.png)
 
+# Data Design
 
+## ERD
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ERD.drawio.png)
 
+# UI Design
+
+## App Map 
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Landing%20Page%20(1).png)
+
+## WireFrame
+
+## Mock-up
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/WireFrame.png)
+
+## Prototype
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/prototype.png)
+
+# Dependencies
+
+## Services
+* We used PayPal API to offer authentication to the paypment made by the customer for the order, and because it offers a safe way of making transactions
