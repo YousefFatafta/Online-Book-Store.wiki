@@ -48,7 +48,7 @@ The website design and functionality including features like search and filteri
 3. The Database maintains many sorts of data required for the system's operation, such as user information, product information, stock availability, and transaction records. It is critical for maintaining data integrity, consistency, and reliability.
 
 4. Integration APIS: 
-* Payment Gateway: Its responsible of the payment and the authentication of the transaction made by the customer.
+* Payment Gateway: Its responsible of the payment and the authentication of the transaction made by the customer, and the one used in this project is PayPal API
 * SMS Gateway: Its responsible of sending an SMS message to the user to confirm the order and the payment.
 
 ## Class Diagram
