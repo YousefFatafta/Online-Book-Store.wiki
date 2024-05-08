@@ -1,1 +1,1 @@
-[SRS](#wiki/SRS)
+[SRS](#SRS)
