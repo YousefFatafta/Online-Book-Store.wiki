@@ -84,7 +84,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Alternative flows: None.|
 
 
-|Use Case: Manage User Account|
+|Use Case: Manage Customer Account|
 |----------------|
 |ID: 6|
 |Brief description: The administrator manage the customers account in case of any issue.|
@@ -98,7 +98,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 
 |Use Case: Manage Security|
 |----------------|
-|ID: 6|
+|ID: 7|
 |Brief description: The administrator reviews and adjusts security settings to mitigate vulnerabilities and ensure system integrity and compliance.|
 |Primary Actors: Administrator.|
 |Secondary Actor: None.|
