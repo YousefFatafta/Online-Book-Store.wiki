@@ -53,12 +53,13 @@ The website design and functionality including features like search and filteri
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Landing%20Page%20(1).png)
 
 ## WireFrame
-[WireFrame Link](https://www.figma.com/proto/fGeEp0lZAHmSMubtQdPumq/WireFrameProject?type=design&node-id=2-72&t=bxSpFZ8SCXqYhBK6-1&scaling=min-zoom&page-id=0%3A1&mode=design)
+[WireFrame Link](https://www.figma.com/proto/fGeEp0lZAHmSMubtQdPumq/WireFrameProject?page-id=0%3A1&type=design&node-id=2-72&viewport=1214%2C716%2C0.27&t=aOv5OJN6GZ3c8pOZ-1&scaling=min-zoom&mode=design)
+
 ## Mock-up
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/WireFrame.png)
 
 ## Prototype
-[Prototype Link](https://www.figma.com/proto/jQRDJvcv0Glyq1aIHtfGHP/BookStore?type=design&node-id=3-14&t=0yl9dKQmAY9NccJr-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=3%3A14&mode=design)
+[Prototype Link](https://www.figma.com/proto/jQRDJvcv0Glyq1aIHtfGHP/BookStore?page-id=0%3A1&type=design&node-id=3-14&viewport=-12%2C555%2C0.22&t=dPTL7SBH6ASDHeCO-1&scaling=scale-down&starting-point-node-id=3%3A14&mode=design)
 
 # Dependencies
 ## External libraries
