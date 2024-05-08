@@ -17,7 +17,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 - Administrator: Responsible for managing the website, user accounts, and security.
 
 ----------------
- hello|
+ |hello|
 ----------------
 
 # Context Diagram
