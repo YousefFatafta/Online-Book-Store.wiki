@@ -14,7 +14,7 @@
 ## Detailed
 ## Step-by-Step
 
-## Data Input and Output
+# Data Input and Output
 
 ## Explanation of data input methods.
 ## Details on exporting or saving data.
