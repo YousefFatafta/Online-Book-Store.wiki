@@ -33,7 +33,8 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Preconditions: None|
 |Main Flow:
  1. The use case starts when the user press on borrow book
- 2. The|
+ 2. The
+|
 
 
 # Functional Requirements
