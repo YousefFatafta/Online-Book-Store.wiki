@@ -27,7 +27,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Use Case: Borrow Book|
 |----------------|
 |ID: 1|
-|Brief description: The customer can borrow a book from the website.|
+|Brief description: <br> The customer can borrow a book from the website.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
 |Preconditions: None.|
@@ -39,7 +39,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Use Case: Buy Book|
 |----------------|
 |ID: 2|
-|Brief description: The customer can buy a book from the website.|
+|Brief description: <br> The customer can buy a book from the website.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
 |Preconditions: None.|
@@ -51,7 +51,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Use Case: Make payment|
 |----------------|
 |ID: 3|
-|Brief description: When the customer wants to order, he/she has to make his/hers payment using their credit/debit card.|
+|Brief description: <br> When the customer wants to order, he/she has to make his/hers payment using their credit/debit card.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
 |Preconditions: None.|
@@ -63,7 +63,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Use Case: Login|
 |----------------|
 |ID: 4|
-|Brief description: When the customer wants to make any payment or ordering he/she has to be logged in.|
+|Brief description: <br> When the customer wants to make any payment or ordering he/she has to be logged in.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
 |Preconditions: SignUp.|
@@ -75,11 +75,11 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Use Case: Manage Website|
 |----------------|
 |ID: 5|
-|Brief description: The administrator manage which books should be added/removed from the website.|
+|Brief description: <br> The administrator manages which books should be added/removed from the website.|
 |Primary Actors: Administrator.|
 |Secondary Actor: None.|
 |Preconditions: None.|
-|Main Flow:<br> 1. The use case starts when the administrator press on add book <br> 2. He/she can add the books.|
+|Main Flow:<br> 1. The use case starts when the administrator presses on add book <br> 2. He/she can add the books.|
 |Postconditions: <br> 1. The website will be updated with the new books.|
 |Alternative flows: None.|
 
@@ -87,7 +87,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Use Case: Manage Customer Account|
 |----------------|
 |ID: 6|
-|Brief description: The administrator manage the customers account in case of any issue.|
+|Brief description: <br> The administrator manages the customers account in case of any issue.|
 |Primary Actors: Administrator.|
 |Secondary Actor: None.|
 |Preconditions: None.|
@@ -99,7 +99,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Use Case: Manage Security|
 |----------------|
 |ID: 7|
-|Brief description: The administrator reviews and adjusts security settings to mitigate vulnerabilities and ensure system integrity and compliance.|
+|Brief description: <br> The administrator reviews and adjusts security settings to mitigate vulnerabilities and ensure system integrity and compliance.|
 |Primary Actors: Administrator.|
 |Secondary Actor: None.|
 |Preconditions: None.|
