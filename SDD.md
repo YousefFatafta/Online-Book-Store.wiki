@@ -53,7 +53,7 @@ The website design and functionality including features like search and filteri
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Landing%20Page%20(1).png)
 
 ## WireFrame
-
+[WireFrame Link](https://www.figma.com/file/fGeEp0lZAHmSMubtQdPumq/WireFrameProject?type=design&node-id=0%3A1&mode=design&t=yuENMh95jVvOUVgr-1)
 ## Mock-up
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/WireFrame.png)
 
