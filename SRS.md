@@ -31,7 +31,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
 |Preconditions: None.|
-|Main Flow:<br> 1. The use case starts when the customer press on borrow book. <br> 2. The book is added to the cart. <br> 3. The customer makes his payment.|
+|Main Flow:<br> 1. The use case starts when the customer press on borrow book. <br> 2. The book is added to the cart. <br> 3. The customer makes his/hers payment.|
 |Postconditions: <br> 1. The system sends an SMS message to the customer to confirm. <br> 2. The customer receives his delivery in 2 days.|
 |Alternative flows: None.| 
 
@@ -43,15 +43,15 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
 |Preconditions: None.|
-|Main Flow:<br> 1. The use case starts when the customer press on buy book. <br> 2. The book is added to the cart. <br> 3. The customer makes his payment.|
-|Postconditions: <br> 1. The system sends an SMS message to the customer to confirm. <br> 2. The customer receives his delivery in 2 days.|
+|Main Flow:<br> 1. The use case starts when the customer press on buy book. <br> 2. The book is added to the cart. <br> 3. The customer makes his/hers payment.|
+|Postconditions: <br> 1. The system sends an SMS message to the customer to confirm. <br> 2. The customer receives his/hers delivery in 2 days.|
 |Alternative flows: None.| 
 
 
 |Use Case: Make payment|
 |----------------|
 |ID: 1|
-|Brief description: When the customer wants to order, he has to make his payment using his credit/debit card.|
+|Brief description: When the customer wants to order, he/she has to make his/hers payment using their credit/debit card.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
 |Preconditions: None.|
@@ -63,7 +63,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Use Case: Login|
 |----------------|
 |ID: 1|
-|Brief description: When the customer wants to do any payment or ordering he has to be logged in.|
+|Brief description: When the customer wants to make any payment or ordering he/she has to be logged in.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
 |Preconditions: SignUp.|
