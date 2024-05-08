@@ -22,9 +22,13 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 # Use Case
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/use%20case%20drawio22.drawio.png)
 
+## Use Case Specification
+
 |Use Case: Online Book Store
 |----------------|
-|
+|ID: 1
+|----------------|
+
 |----------------|
 
 # Functional Requirements
