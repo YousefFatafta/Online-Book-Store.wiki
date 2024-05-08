@@ -24,7 +24,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 
 ## Use Case Specification
 
-|Use Case: Online Book Store
+|Use Case: Online Book Store|
 |----------------|
 |ID: 1|
 Brief Description:
