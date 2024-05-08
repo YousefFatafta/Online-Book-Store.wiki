@@ -58,7 +58,7 @@ The website design and functionality including features like search and filteri
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/WireFrame.png)
 
 ## Prototype
-![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/prototype.png)
+[Prototype Link](https://www.figma.com/file/jQRDJvcv0Glyq1aIHtfGHP/BookStore?type=design&node-id=0%3A1&mode=design&t=cTqp2gl497Zx4o8c-1)
 
 # Dependencies
 ## External libraries
