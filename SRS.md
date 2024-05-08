@@ -32,8 +32,8 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Secondary Actor: None|
 |Preconditions: None|
 |Main Flow: 
-|The  use case starts when the user press on borrow book
-|The |
+The  use case starts when the user press on borrow book
+The 
 
 
 # Functional Requirements
