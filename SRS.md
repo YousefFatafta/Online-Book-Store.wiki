@@ -38,7 +38,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 
 |Use Case: Buy Book|
 |----------------|
-|ID: 1|
+|ID: 2|
 |Brief description: The customer can buy a book from the website.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
@@ -50,7 +50,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 
 |Use Case: Make payment|
 |----------------|
-|ID: 1|
+|ID: 3|
 |Brief description: When the customer wants to order, he/she has to make his/hers payment using their credit/debit card.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
@@ -62,7 +62,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 
 |Use Case: Login|
 |----------------|
-|ID: 1|
+|ID: 4|
 |Brief description: When the customer wants to make any payment or ordering he/she has to be logged in.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
@@ -71,6 +71,41 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Postconditions: <br> 1. The system sends an SMS message to the customer with the receipt.|
 |Alternative flows: 1. If the customer does not have an account, they should signup.|
 
+
+|Use Case: Manage Website|
+|----------------|
+|ID: 5|
+|Brief description: The administrator manage which books should be added/removed from the website.|
+|Primary Actors: Administrator.|
+|Secondary Actor: None.|
+|Preconditions: None.|
+|Main Flow:<br> 1. The use case starts when the administrator press on add book <br> 2. He/she can add the books.|
+|Postconditions: <br> 1. The website will be updated with the new books.|
+|Alternative flows: None.|
+
+
+|Use Case: Manage User Account|
+|----------------|
+|ID: 6|
+|Brief description: The administrator manage the customers account in case of any issue.|
+|Primary Actors: Administrator.|
+|Secondary Actor: None.|
+|Preconditions: None.|
+|Main Flow:<br> 1. The administrator logs into the system and navigates to the account management section. <br> 2. The administrator selects the user account they need to manage, typically identified by a unique identifier or username. <br> 3. The system displays the details of the selected user account, including personal information, account status, and any relevant settings.|
+|Postconditions: <br> 1. The user account has been successfully managed, and any issues or concerns have been addressed by the administrator.|
+|Alternative flows: None.|
+
+
+|Use Case: Manage Security|
+|----------------|
+|ID: 6|
+|Brief description: The administrator reviews and adjusts security settings to mitigate vulnerabilities and ensure system integrity and compliance.|
+|Primary Actors: Administrator.|
+|Secondary Actor: None.|
+|Preconditions: None.|
+|Main Flow:<br> 1. The administrator logs into the system and navigates to the security management section. <br> 2. The system presents the current security configurations, including access controls, authentication methods, and any other relevant security measures. <br> 3. The administrator reviews the security settings to identify any potential vulnerabilities, anomalies, or breaches. <br> 4. If any security issues are identified, the administrator takes appropriate actions. <br> 5. The administrator applies any necessary security updates or patches to the system to address known vulnerabilities and ensure compliance with best practices.|
+|Postconditions: <br> 1. The system's security settings have been reviewed and adjusted as necessary to address any identified concerns or vulnerabilities. <br> 2. Security updates have been applied to the system to enhance protection against potential threats and ensure compliance with security standards.|
+|Alternative flows: None.|
 
 # Functional Requirements
 
