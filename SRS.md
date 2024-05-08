@@ -24,14 +24,52 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 
 ## Use Case Specification
 
-|Use Case: Online Book Store|
+|Use Case: Borrow Book|
 |----------------|
 |ID: 1|
-|Brief description: The user can borrow a book|
-|Primary Actors: Customer|
-|Secondary Actor: None|
-|Preconditions: None|
-|Main Flow:<br> 1. The use case starts when the customer press on borrow book. <br> 2. The book is added to the cart <br> 3. The customer makes his payment|
+|Brief description: The customer can borrow a book.|
+|Primary Actors: Customer.|
+|Secondary Actor: None.|
+|Preconditions: None.|
+|Main Flow:<br> 1. The use case starts when the customer press on borrow book. <br> 2. The book is added to the cart. <br> 3. The customer makes his payment.|
+|Postconditions: <br> 1. The system sends an SMS message to the customer to confirm. <br> 2. The customer receives his delivery in 2 days.|
+|Alternative flows: None.| 
+
+
+|Use Case: Buy Book|
+|----------------|
+|ID: 1|
+|Brief description: The customer can buy a book.|
+|Primary Actors: Customer.|
+|Secondary Actor: None.|
+|Preconditions: None.|
+|Main Flow:<br> 1. The use case starts when the customer press on buy book. <br> 2. The book is added to the cart. <br> 3. The customer makes his payment.|
+|Postconditions: <br> 1. The system sends an SMS message to the customer to confirm. <br> 2. The customer receives his delivery in 2 days.|
+|Alternative flows: None.| 
+
+
+|Use Case: Make payment|
+|----------------|
+|ID: 1|
+|Brief description: The customer when he wants to order he has to make his payment using his credit/debit card.|
+|Primary Actors: Customer.|
+|Secondary Actor: None.|
+|Preconditions: None.|
+|Main Flow:<br> 1. The use case starts when the customer has some items in the cart <br> 2. He/she presses on make payment.|
+|Postconditions: <br> 1. The system sends an SMS message to the customer with the receipt.|
+|Alternative flows: None.| 
+
+
+|Use Case: Make payment|
+|----------------|
+|ID: 1|
+|Brief description: The customer when he wants to order he has to make his payment using his credit/debit card.|
+|Primary Actors: Customer.|
+|Secondary Actor: None.|
+|Preconditions: None.|
+|Main Flow:<br> 1. The use case starts when the customer has some items in the cart <br> 2. He/she presses on make payment.|
+|Postconditions: <br> 1. The system sends an SMS message to the customer with the receipt.|
+|Alternative flows: None.| 
 
 
 # Functional Requirements
