@@ -15,10 +15,6 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 # Actors/ Roles
 - Customer: accessing the website to borrow or buy books.
 - Administrator: Responsible for managing the website, user accounts, and security.
-|Use Case: Online Book Store|
-|----------------|
-|
-|----------------|
 
 # Context Diagram
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Context1.drawio.png)
@@ -26,7 +22,10 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 # Use Case
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/use%20case%20drawio22.drawio.png)
 
-
+|Use Case: Online Book Store
+|----------------|
+|
+|----------------|
 
 # Functional Requirements
 
