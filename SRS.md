@@ -27,9 +27,8 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Use Case: Online Book Store|
 |----------------|
 |ID: 1|
-Brief Description:
+|Brief description:
 The user can borrow a book|
-
 
 # Functional Requirements
 
