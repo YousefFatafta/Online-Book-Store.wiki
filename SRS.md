@@ -31,8 +31,9 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Primary Actors: Customer|
 |Secondary Actor: None|
 |Preconditions: None|
-| 1    | User presses the "Borrow Book" button               | Initiates the borrowing process.                                                                     |
-| 2    | System prompts the user to search for the book      | Requests the user to enter search criteria such as book title, author, or any other relevant data. |
+|Main Flow: 
+|The  use case starts when the user press on borrow book
+|The |
 
 
 # Functional Requirements
