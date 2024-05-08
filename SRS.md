@@ -27,7 +27,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Use Case: Borrow Book|
 |----------------|
 |ID: 1|
-|Brief description: The customer can borrow a book.|
+|Brief description: The customer can borrow a book from the website.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
 |Preconditions: None.|
@@ -39,7 +39,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Use Case: Buy Book|
 |----------------|
 |ID: 1|
-|Brief description: The customer can buy a book.|
+|Brief description: The customer can buy a book from the website.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
 |Preconditions: None.|
@@ -51,7 +51,7 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Use Case: Make payment|
 |----------------|
 |ID: 1|
-|Brief description: The customer when he wants to order he has to make his payment using his credit/debit card.|
+|Brief description: When the customer wants to order, he has to make his payment using his credit/debit card.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
 |Preconditions: None.|
@@ -60,16 +60,16 @@ Welcome to our website, where we made reading much simpler and easier to you, th
 |Alternative flows: None.| 
 
 
-|Use Case: Make payment|
+|Use Case: Login|
 |----------------|
 |ID: 1|
-|Brief description: The customer when he wants to order he has to make his payment using his credit/debit card.|
+|Brief description: When the customer wants to do any payment or ordering he has to be logged in.|
 |Primary Actors: Customer.|
 |Secondary Actor: None.|
-|Preconditions: None.|
-|Main Flow:<br> 1. The use case starts when the customer has some items in the cart <br> 2. He/she presses on make payment.|
+|Preconditions: SignUp.|
+|Main Flow:<br> 1. The use case starts when the customer needs to login <br> 2. He/she should have an account to do so.|
 |Postconditions: <br> 1. The system sends an SMS message to the customer with the receipt.|
-|Alternative flows: None.| 
+|Alternative flows: 1. If the customer does not have an account, they should signup.|
 
 
 # Functional Requirements
