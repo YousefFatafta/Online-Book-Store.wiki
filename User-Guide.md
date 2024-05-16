@@ -70,24 +70,25 @@
 
 ## Explanation of data input methods.
 1. Adding New Books:
-   * Users with appropriate permissions can input data for new books into the system.
-   * This typically involves filling out a form with details such as book title, price, and cover image.
-   * Additional information such as pricing, availability, and related metadata may also be included.
+
+* Users with appropriate permissions can input data for new books into the system.
+* This typically involves filling out a form with details such as book title, price, and cover image.
+* Additional information such as pricing, availability, and related metadata may also be included.
 
 2. Managing User Accounts:
-   * Users can input data related to their accounts, such as personal information and preferences.
-   * This includes creating new user accounts by providing necessary details such as name, email address, and password.
-   * Users can also update their account information, including profile details, shipping addresses, and payment methods.
+* Users can input data related to their accounts, such as personal information and preferences.
+* This includes creating new user accounts by providing necessary details such as name, email address, and password.
+* Users can also update their account information, including profile details, shipping addresses, and payment methods.
 
 ## Details on exporting or saving data.
 
 1. Exporting Book Data:
-   * Administrators or authorized users may have the option to export book data from the system.
-   * This can include exporting a list of all books in the inventory, along with their details such as titles, and prices.
+* Administrators or authorized users may have the option to export book data from the system.
+* This can include exporting a list of all books in the inventory, along with their details such as titles, and prices.
 
 2. Exporting Order Data:
-   * Order data, including details such as order numbers, book titles, quantities, prices, and customer information, can be exported from the system.
-   * This allows administrators to track sales trends, analyze customer behavior, and generate reports for accounting and inventory management purposes.
+* Order data, including details such as order numbers, book titles, quantities, prices, and customer information, can be exported from the system.
+* This allows administrators to track sales trends, analyze customer behavior, and generate reports for accounting and inventory management purposes.
 
 # Troubleshooting and FAQs
 
