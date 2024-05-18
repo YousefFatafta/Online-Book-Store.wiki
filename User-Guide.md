@@ -92,8 +92,37 @@
 
 # Troubleshooting and FAQs
 
-## Common issues and solutions.
+## Common issues and solutions:
+
+### Issues:
+
+* Lost or damaged items
+* Limited payment options
+* Security concerns
+* Payment gateway failures
+
+### Solutions:
+
+* Use reliable packaging for valuable items to minimize the risk of loss or damage.
+* Offer multiple payment methods (credit/debit cards, PayPal).
+* Ensure the payment process.
+* Have a backup payment gateway to handle failures.
+
 ## Frequently asked questions and answers.
+
+### Questions: 
+
+* How do I create an account?
+* How do I place an order?
+* My package hasn't arrived. What should I do?
+* How can I find a specific book?
+
+### Answers:
+
+* Click on the "Sign Up" button at the top right corner of our homepage. Fill in the required details and click "Submit."
+* Browse for a book, add items to your cart, and proceed to checkout. 
+* Check the tracking status. If it's lost, contact our customer service with your order number.
+* Use the search bar at the top of our homepage to enter the book title. 
 
 # Tips and Best Practices:
 
@@ -105,11 +134,33 @@
 ## Information on user roles and permissions.
 ## Guidance on security features and settings.
 
+* Payment Security: Secure payment gateways protect transactions by encrypting credit card information, such as PayPal.
+* Strong Password Policies: Require passwords to be at least 8 characters long and include a mix of letters, numbers, and special characters.
+* Secured APIs: APIs should be secured to prevent unauthorized access and data.
+* Data Encryption: Encrypting sensitive data stored in the database ensures that it remains protected even if the database is compromised.
+
 # Support and Contact Information:
 
-## Contact details for customer support.
-## Links to online resources, forums, or community support.
+## Contact details and Online resources.
+
+* Email Address: OnlineBookStore@gmail.com
+
+* Phone Number:  07 9917 8395
+
+* Social Media:
+
+  * Facebook: [facebook.com/onlinebookstore](https://facebook.com/onlinebookstore)
+  * Twitter: [twitter.com/onlinebookstore](https://twitter.com/onlinebookstore)
+  * Instagram: [instagram.com/onlinebookstore](https://instagram.com/onlinebookstore)
+
+* Help Center: Visit Help Center for quick answers to questions.
 
 # Glossary:
 
 ## Definitions of key terms and acronyms used in the user guide.
+
+* Account: a personal profile created by a user to manage orders, personal information, and preferences on the online book store.
+* Add to Cart: allows users to select and store items they wish to purchase in a shopping cart until they are ready to check out.
+* Checkout: users finish their purchases by providing payment information and confirming their order.
+* Customer Service: Service provided to help users with any issues or questions they may have about their orders, accounts, or the website.
+
