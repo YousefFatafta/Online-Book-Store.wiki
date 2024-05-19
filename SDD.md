@@ -2,7 +2,7 @@
 1. [Data Design](#Data-Design)
 2. [UI Design](#UI-Design)
 3. [Architectural Design](#Architectural-Design)
-
+4. [Design Patterns and Principles](Design-Patterns-and-Principles)
 # Introduction
 
 ## Purpose 
@@ -42,6 +42,7 @@ The website design and functionality including features like search and filteri
 ## Interactions
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ss1.drawio.png)
 
+# Design Patterns and Principles
 # Data Design
 
 ## ERD
