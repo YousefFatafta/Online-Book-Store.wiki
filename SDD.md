@@ -44,10 +44,10 @@ The website design and functionality including features like search and filteri
 
 # Design Patterns and Principles
 ## Patterns
-* Observer Pattern <br>- Order Status Notifications: Allows the system to notify users about their order status updates.
+* Observer Pattern <br>- Order Status Notifications: Allows the system to notify the customer about his/her order status updates.
 
 ## Principles
-* Single Responsibility Principle (SRP) <br>- Each class has a single responsibility: <br>1. Order has the details of the order. <br>2. Book have the book details. <br>3. Customer has the customer details. <br>4. Cart has the details of the items that the customer added.
+* Single Responsibility Principle (SRP) <br>- Each class has a single responsibility: <br>1. Order class has the details of the order. <br>2. Book class has the book details. <br>3. Customer class has the customer details. <br>4. Cart class has the details of the items that the customer added.
 # Data Design
 
 ## ERD
