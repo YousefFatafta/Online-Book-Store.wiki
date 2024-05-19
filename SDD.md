@@ -43,6 +43,11 @@ The website design and functionality including features like search and filteri
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ss1.drawio.png)
 
 # Design Patterns and Principles
+## Patterns
+* Observer Pattern <br>- Order Status Notifications: Allows the system to notify users about their order status updates.
+
+## Principles
+* Single Responsibility Principle (SRP) <br>- Each class has a single responsibility: <br>1. Order has the details of the order. <br>2. Book have the book details. <br>3. Customer has the customer details. <br>4. Cart has the details of the items that the customer added.
 # Data Design
 
 ## ERD
