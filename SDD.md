@@ -2,7 +2,7 @@
 1. [Data Design](#Data-Design)
 2. [UI Design](#UI-Design)
 3. [Architectural Design](#Architectural-Design)
-4. [Design Patterns and Principles](Design-Patterns-and-Principles)
+4. [Design Patterns and Principles](#Design-Patterns-and-Principles)
 # Introduction
 
 ## Purpose 
