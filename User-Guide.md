@@ -164,7 +164,7 @@
 
    * Permission: View available books
    * Actions: 
-         * View lists of books based on search results or browsing categories.
+           * View lists of books based on search results or browsing categories.
 
 2. Viewing Book Details
 
