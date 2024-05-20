@@ -4,7 +4,7 @@
 3. [Features and Functionalities](#Features-and-Functionalities)
    * [How To LogIn](#How-To-Login)
    * [How to SignUp](#How-to-SignUp)
-   * [How to add items into cart](#How-to-add-items-into-cart)
+   * [How to add items into cart](#How-to-add-items-into-the-cart)
    * [How to place an order](#How-to-place-an-order)
    * [How to find the book you want](#How-to-find-the-book-you-want)
 
