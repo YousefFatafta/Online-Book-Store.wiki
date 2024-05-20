@@ -61,7 +61,7 @@
 1. Navigate to the sign in page.
 2. Enter your email and password, and make sure that they are correct.
 3. Click on the login button.
-
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/1000.png)
 
 ## How to SignUp
 1. Navigate to the sign up page.
