@@ -50,7 +50,7 @@
 
 3. The List Of Books, when you press it will take you to the page that has all of the books listed, in which you can see the title of the book and their prices and add them to your cart.
 
-## How to SignIn
+## How to LogIn
 1. Navigate to the sign in page.
 2. Enter your email and password, and make sure that they are correct.
 3. Click on the login button.
