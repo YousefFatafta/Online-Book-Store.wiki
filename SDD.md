@@ -99,7 +99,7 @@ The website design and functionality including features like search and filteri
 [WireFrame Link](https://www.figma.com/proto/fGeEp0lZAHmSMubtQdPumq/WireFrameProject?page-id=0%3A1&type=design&node-id=2-72&viewport=1214%2C716%2C0.27&t=aOv5OJN6GZ3c8pOZ-1&scaling=min-zoom&mode=design)
 
 ## Mock-up
-![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Wireframe%20Flowchart%20Whiteboard%20(1).png)
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Wireframe%20Flowchart%20Whiteboard%20(2).png)
 
 ## Prototype
 [Prototype Link](https://www.figma.com/proto/jQRDJvcv0Glyq1aIHtfGHP/BookStore?page-id=0%3A1&node-id=3-14&viewport=64%2C652%2C0.42&t=lKbvv6XPxo0i87IY-1&scaling=scale-down&starting-point-node-id=3%3A14)
