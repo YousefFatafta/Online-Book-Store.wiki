@@ -68,6 +68,8 @@
 1. Navigate to the sign up page.
 2. Enter your name, email, password, and phone number.
 3. Click on the signup button.
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/1002.png)
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/1003.png)
 
 ## How to add items into cart
 1. Navigate to the list of books.
