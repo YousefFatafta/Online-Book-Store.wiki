@@ -78,8 +78,7 @@
 
 ## How to find the book you want
 1. Navigate to the list of books page.
-2. Search for the book using the search bar.
-3. Search for the book according to its genre.
+2. Search for the book according to its genre.
 
 # Data Input and Output
 
