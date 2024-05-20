@@ -77,8 +77,8 @@
 2. Press on the pay by card button.
 
 ## How to find the book you want
-1. Navigate to the list of books page.
-2. Search for the book according to its genre.
+1. Navigate to home page.
+2. Search for the book using the search bar.
 
 # Data Input and Output
 
