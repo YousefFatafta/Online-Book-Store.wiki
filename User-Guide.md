@@ -1,3 +1,15 @@
+# Table Of Contents
+1. [Introduction](#Introduction)
+2. [User Interface Overview](#User-Interface-Overview)
+3. [Features and Functionalities](#Features-and-Functionalities)
+4. [Data Input and Output](#Data-Input-and-Output)
+5. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
+6. [Tips and Best Practices](#Tips-and-Best-Practices)
+7. [User Permissions and Security](#User-Permissions-and-Security)
+8. [Support and Contact Information](#Support-and-Contact-Information)
+9. [Glossary](#Glossary)
+
+
 # Introduction
 
 ## Overview
