@@ -176,14 +176,12 @@
 1. Browsing and Searching for Books
 
    * Permission: View available books
-   * Actions:
-         * View lists of books based on search results or browsing categories.
+   * Actions: View lists of books based on search results or browsing categories.
 
 2. Viewing Book Details
 
     * Permission: Access detailed information about books
-    * Actions:
-         * Click on a book to view detailed information, such as descriptions, reviews, ratings, author information, and price.
+    * Actions: Click on a book to view detailed information, such as descriptions, reviews, ratings, author information, and price.
 
 3. Adding Books to Cart
 
