@@ -213,9 +213,8 @@
 
 * Social Media:
 
-  * Facebook: [facebook.com/onlinebookstore](https://facebook.com/onlinebookstore)
-  * Twitter: [twitter.com/onlinebookstore](https://twitter.com/onlinebookstore)
   * Instagram: [instagram.com/onlinebookstore](https://instagram.com/onlinebookstore)
+  * Facebook: [facebook.com/onlinebookstore](https://facebook.com/onlinebookstore)
 
 * Phone Number:  +962 7 9917 8395
 
