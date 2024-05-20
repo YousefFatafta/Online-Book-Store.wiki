@@ -80,6 +80,7 @@ The website design and functionality including features like search and filteri
 # Design Patterns and Principles
 ## Patterns
 * Observer Pattern <br>- Order Status Notifications: Allows the system to notify the customer about his/her order status updates.
+* Model-View-Controller(MVC) <br>- The model is responsible for managing the data of this website <br>- The view is responsible for displaying the data provided by the Model to the user. <br>- The controller receives user input from the view, processes it, and returns the results to the view.
 
 ## Principles
 * Single Responsibility Principle (SRP) <br>- Each class has a single responsibility: <br>1. Order class has the details of the order. <br>2. Book class has the book details. <br>3. Customer class has the customer details. <br>4. Cart class has the details of the items that the customer added.
