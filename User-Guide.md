@@ -56,10 +56,12 @@
 
 3. The List Of Books, when you press it will take you to the page that has all of the books listed, in which you can see the title of the book and their prices and add them to your cart.
 
+
 ## How to LogIn
 1. Navigate to the sign in page.
 2. Enter your email and password, and make sure that they are correct.
 3. Click on the login button.
+
 
 ## How to SignUp
 1. Navigate to the sign up page.
@@ -69,16 +71,24 @@
 ## How to add items into cart
 1. Navigate to the list of books.
 2. Add the book that you want to the cart.
+
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/1.png)
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/2.png)
+
 
 ## How to place an order
 1. Navigate to the checkout page.
 2. Press on the pay by card button.
 
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/3.png)
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/4.png)
+
+
 ## How to find the book you want
 1. Navigate to home page.
 2. Search for the book using the search bar.
+
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/6.png)
 
 # Data Input and Output
 
