@@ -66,14 +66,18 @@
 2. Enter your name, email, password, and phone number.
 3. Click on the signup button.
 
+## How to add items into the cart
+1. Navigate to the list of books.
+2. Add the book that you want to the cart.
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/1.png)
 ## How to place an order
 1. Navigate to the checkout page.
 2. Press on the pay by card button.
 
 ## How to find the book you want
-1. Navigate to the list of books page
-2. Search for the book using the search bar
-3. Search for the book according to its genre
+1. Navigate to the list of books page.
+2. Search for the book using the search bar.
+3. Search for the book according to its genre.
 
 # Data Input and Output
 
