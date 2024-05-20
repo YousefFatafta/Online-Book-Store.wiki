@@ -3,6 +3,10 @@
 2. [User Interface Overview](#User-Interface-Overview)
 3. [Features and Functionalities](#Features-and-Functionalities)
    * [How To LogIn](#How-To-Login)
+   * [How to SignUp](#How-to-SignUp)
+   * [How to place an order](#How-to-place-an-order)
+   * [How to find the book you want](#How-to-find-the-book-you-want)
+
 
 4. [Data Input and Output](#Data-Input-and-Output)
 5. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
