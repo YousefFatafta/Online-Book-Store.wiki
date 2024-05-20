@@ -101,7 +101,7 @@ The website design and functionality including features like search and filteri
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/prototype.png)
 
 ## Prototype
-[Prototype Link](https://www.figma.com/proto/jQRDJvcv0Glyq1aIHtfGHP/BookStore?page-id=0%3A1&type=design&node-id=3-14&viewport=-12%2C555%2C0.22&t=dPTL7SBH6ASDHeCO-1&scaling=scale-down&starting-point-node-id=3%3A14&mode=design)
+[Prototype Link](https://www.figma.com/proto/jQRDJvcv0Glyq1aIHtfGHP/BookStore?page-id=0%3A1&node-id=3-14&viewport=64%2C652%2C0.42&t=lKbvv6XPxo0i87IY-1&scaling=scale-down&starting-point-node-id=3%3A14)
 
 # Dependencies
 ## External libraries
