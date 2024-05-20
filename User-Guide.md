@@ -108,33 +108,33 @@
 
 ### Issues:
 
-* Lost or damaged items
-* Limited payment options
-* Security concerns
-* Payment gateway failures
+1. Lost or damaged items
+2. Limited payment options
+3. Security concerns
+4. Payment gateway failures
 
 ### Solutions:
 
-* Use reliable packaging for valuable items to minimize the risk of loss or damage.
-* Offer multiple payment methods (credit/debit cards, PayPal).
-* Ensure the payment process.
-* Have a backup payment gateway to handle failures.
+1. Use reliable packaging for valuable items to minimize the risk of loss or damage.
+2. Offer multiple payment methods (credit/debit cards, PayPal).
+3. Ensure the payment process.
+4. Have a backup payment gateway to handle failures.
 
 ## Frequently asked questions and answers.
 
 ### Questions: 
 
-* How do I create an account?
-* How do I place an order?
-* My package hasn't arrived. What should I do?
-* How can I find a specific book?
+1. How do I create an account?
+2. How do I place an order?
+3. My package hasn't arrived. What should I do?
+4. How can I find a specific book?
 
 ### Answers:
 
-* Click on the "Sign Up" button at the top right corner of our homepage. Fill in the required details and click "Submit."
-* Browse for a book, add items to your cart, and proceed to checkout. 
-* Check the tracking status. If it's lost, contact our customer service with your order number.
-* Use the search bar at the top of our homepage to enter the book title. 
+1. Click on the "Sign Up" button at the top right corner of our homepage. Fill in the required details and click "Submit."
+2. Browse for a book, add items to your cart, and proceed to checkout. 
+3. Check the tracking status. If it's lost, contact our customer service with your order number.
+4. Use the search bar at the top of our homepage to enter the book title. 
 
 # Tips and Best Practices:
 
