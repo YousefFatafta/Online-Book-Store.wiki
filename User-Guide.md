@@ -162,26 +162,23 @@
 
 1. Browsing and Searching for Books
 
-   * Permission: View available books
-   * Actions: View lists of books based on search results or browsing categories.
+   * Permission: View available books.
+        * View lists of books based on search results or browsing categories.
 
 2. Viewing Book Details
 
-    * Permission: Access detailed information about books
-    * Actions: 
+    * Permission: Access detailed information about books.
          * Click on a book to view detailed information, such as descriptions, reviews, ratings, author information, and price.
 
 3. Adding Books to Cart
 
-    * Permission: Add books to the shopping cart
-    * Actions:
+    * Permission: Add books to the shopping cart.
          * Select a book and add it to the shopping cart.
          * Modify the cart by adding or removing items before checkout.
 
 4. Placing Orders
 
-    * Permission: Proceed to checkout and place orders
-    * Actions:
+    * Permission: Proceed to checkout and place orders.
         * Review the shopping cart and proceed to checkout.
         * Provide shipping and payment information.
         * Confirm and place the order.
