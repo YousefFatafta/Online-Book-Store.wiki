@@ -42,6 +42,35 @@ The website design and functionality including features like search and filteri
 ## Interactions
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ss1.drawio.png)
 
+1. Searching for Books
+
+   * The customer initiates a search for books by sending a request to the Website.
+   * The website forwards this request to the BookStore to retrieve the book inventory.
+   * BookStore queries its database or inventory system and returns a list of available books to the Website.
+   * The website displays the search results to the Customer.
+
+2. Viewing Book Details
+
+   * The customer selects a book to view its details from the search results.
+   * The website sends a request to the BookStore to get detailed information about the selected book.
+   * BookStore retrieves the book details from its database and sends this information back to the Website.
+   * The website displays the book details to the Customer.
+
+3. Adding a Book to the Cart
+
+   * The customer decides to add the book to their cart and sends an add-to-cart request to the Website.
+   * The website processes this request and updates the cart.
+   * The website confirms the addition to the cart and notifies the Customer.
+
+4. Checkout
+
+   * The customer proceeds to checkout after adding books to the cart.
+   * The website initiates the checkout process.
+   * During the checkout process, the Website interacts with the Payment system to process the payment.
+   * The payment system handles the payment processing and returns a payment confirmation to the Website.
+   * The website then confirms the successful checkout to the Customer.
+
+
 # Design Patterns and Principles
 ## Patterns
 * Observer Pattern <br>- Order Status Notifications: Allows the system to notify the customer about his/her order status updates.
