@@ -103,35 +103,25 @@
 
 ## Common issues and solutions:
 
-### Issues:
+1. Issue: Lost or damaged items
+   * Solution: Use reliable packaging for valuable items to minimize the risk of loss or damage.
+2. Issue: Limited payment options
+   * Solution: Offer multiple payment methods (credit/debit cards, PayPal).
+3. Issue: Security concerns
+   * Solution: Ensure the payment process.
+4. Issue: Payment gateway failures
+   * Solution: Have a backup payment gateway to handle failures.
 
-1. Lost or damaged items
-2. Limited payment options
-3. Security concerns
-4. Payment gateway failures
+## Frequently asked questions and answers. 
 
-### Solutions:
-
-1. Use reliable packaging for valuable items to minimize the risk of loss or damage.
-2. Offer multiple payment methods (credit/debit cards, PayPal).
-3. Ensure the payment process.
-4. Have a backup payment gateway to handle failures.
-
-## Frequently asked questions and answers.
-
-### Questions: 
-
-1. How do I create an account?
-2. How do I place an order?
-3. My package hasn't arrived. What should I do?
-4. How can I find a specific book?
-
-### Answers:
-
-1. Click on the "Sign Up" button at the top right corner of our homepage. Fill in the required details and click "Submit."
-2. Browse for a book, add items to your cart, and proceed to checkout. 
-3. Check the tracking status. If it's lost, contact our customer service with your order number.
-4. Use the search bar at the top of our homepage to enter the book title. 
+1. Question: How do I create an account?
+   * Answer: Click on the "Sign Up" button at the top right corner of our homepage. Fill in the required details and click "Submit."
+2. Question: How do I place an order?
+   * Answer: Browse for a book, add items to your cart, and proceed to checkout. 
+3. Question: My package hasn't arrived. What should I do?
+   * Answer: Check the tracking status. If it's lost, contact our customer service with your order number.
+4. Question: How can I find a specific book?
+   * Answer: Use the search bar at the top of our homepage to enter the book title. 
 
 # Tips and Best Practices:
 
