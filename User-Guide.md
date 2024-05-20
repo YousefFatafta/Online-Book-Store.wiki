@@ -49,34 +49,24 @@
 
 3. The List Of Books, when you press it will take you to the page that has all of the books listed, in which you can see the title of the book and their prices and add them to your cart.
 
-## Step-by-Step
+## How to SignIn
+1. Navigate to the sign in page.
+2. Enter your email and password, and make sure that they are correct.
+3. Click on the login button.
 
-* SignIn Page
+## How to SignUp
+1. Navigate to the sign up page.
+2. Enter your name, email, password, and phone number.
+3. Click on the signup button.
 
-1. Enter your email address and password in the provided fields.
-2. Click on the "Sign In" button.
-3. If the credentials are correct, you'll be redirected to your account dashboard.
-4. If the credentials are incorrect, an error message will be displayed prompting you to enter the correct details.
+## How to place an order
+1. Navigate to the checkout page.
+2. Press on the pay by card button.
 
-* SignUp Page
-1. Click on the "Sign Up" link if you're a new user.
-2. Fill out the registration form with your name, email address, and password.
-3. Click on the "Sign Up" button.
-4. If the registration is successful, you'll receive a confirmation email.
-5. Follow the instructions in the email to verify your account and complete the registration process.
-
-* Checkout Page
-
-1. Review the list of items in your shopping cart, including titles, quantities, and prices.
-2. Make any necessary adjustments to your cart.
-3. Choose your preferred payment method.
-4. Enter your payment details, including card number, expiration date, CVV, and billing address.
-
-* List of Books Page
-
-1. Scroll through the list of book listings on the page.
-2. If you find a book you want to purchase, click on the "Add to Cart" button.
-3. The book will be added to your shopping cart, and you can proceed to checkout when ready.
+## How to find the book you want
+1. Navigate to the list of books page
+2. Search for the book using the search bar
+3. Search for the book according to its genre
 
 # Data Input and Output
 
