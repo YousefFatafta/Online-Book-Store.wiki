@@ -211,15 +211,15 @@
 
 * Email Address: OnlineBookStore@gmail.com
 
-* Phone Number:  07 9917 8395
-
 * Social Media:
 
   * Facebook: [facebook.com/onlinebookstore](https://facebook.com/onlinebookstore)
   * Twitter: [twitter.com/onlinebookstore](https://twitter.com/onlinebookstore)
   * Instagram: [instagram.com/onlinebookstore](https://instagram.com/onlinebookstore)
 
-* Help Center: Visit Help Center for quick answers to questions.
+* Phone Number:  +962 7 9917 8395
+
+* Help Center: help center to answer questions.
 
 # Glossary:
 
