@@ -23,6 +23,7 @@
 * Students looking for textbooks or reference materials for their studies.
 
 # User Interface Overview
+![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/Landing%20Page%20(1).png)
 
 ## Description
 * The user interface of the Online Book Store is designed to be intuitive and user-friendly, providing easy access to a wide selection of books.
