@@ -1,8 +1,14 @@
 # Table of contents
-1. [Data Design](#Data-Design)
-2. [UI Design](#UI-Design)
-3. [Architectural Design](#Architectural-Design)
-4. [Design Patterns and Principles](#Design-Patterns-and-Principles)
+1. [Introduction](#Introduction)
+2. [Software Architectural](#Software-Architectural)
+3. [Design Patterns and Principles](#Design-Patterns-and-Principles)
+4. [Data Design](#Data-Design)
+5. [UI Design](#UI-Design)
+6. [Dependencies](#Dependencies)
+
+
+
+
 # Introduction
 
 ## Purpose 
@@ -13,7 +19,7 @@ These platforms encourage connection and dialogue among book lovers, thereby imp
 
 The website design and functionality including features like search and filtering options, personalized suggestions, user reviews and simple payment procedure. Determine the types of books to provide, such as authors, and formats. Set up secure payment methods and speed the checkout process. Provide a simple and attractive design of the interface.
 
-# Architectural Design
+# Software Architectural
 
 ## Overview
 ![](https://github.com/YousefFatafta/Online-Book-Store/blob/main/ComponentDiagram.png)
@@ -77,6 +83,7 @@ The website design and functionality including features like search and filteri
 
 ## Principles
 * Single Responsibility Principle (SRP) <br>- Each class has a single responsibility: <br>1. Order class has the details of the order. <br>2. Book class has the book details. <br>3. Customer class has the customer details. <br>4. Cart class has the details of the items that the customer added.
+
 # Data Design
 
 ## ERD
