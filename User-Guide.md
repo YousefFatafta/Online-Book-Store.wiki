@@ -2,7 +2,8 @@
 1. [Introduction](#Introduction)
 2. [User Interface Overview](#User-Interface-Overview)
 3. [Features and Functionalities](#Features-and-Functionalities)
-* [How To LogIn](#How-To-Login)
+   * [How To LogIn](#How-To-Login)
+
 4. [Data Input and Output](#Data-Input-and-Output)
 5. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
 6. [Tips and Best Practices](#Tips-and-Best-Practices)
